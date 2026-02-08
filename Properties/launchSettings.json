@@ -1,0 +1,8 @@
+{
+  "profiles": {
+    "Navigation.Net": {
+      "commandName": "Project",
+      "commandLineArgs": "--print"
+    }
+  }
+}
