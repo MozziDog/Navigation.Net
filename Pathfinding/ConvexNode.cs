@@ -21,7 +21,7 @@ namespace Navigation.Net.Pathfinding
         {
             _boundary = poly;
             _point = poly.GetCenterOfMass();
-            _adj = new();
+            _adj = new List<INavNode>();
         }
 
         public bool AddConnection(INavNode neighbour)

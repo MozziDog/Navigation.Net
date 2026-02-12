@@ -16,7 +16,7 @@ namespace TriangleNet
             var width = bounds.Width;
             var height = bounds.Height;
 
-            var random = Random.Shared;
+            var random = new Random();
 
             for (int i = 0; i < n; i++)
             {

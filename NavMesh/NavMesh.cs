@@ -13,9 +13,9 @@ namespace Navigation.Net
         private List<(Vertex, Vertex, double, double)> _links;
         private NavGraph _graph;
     
-        internal Polygon InputMesh => _inputMesh;
         internal List<Polygon> MergedPolygons => _mergedPolygons;
         internal List<(Vertex, Vertex, double, double)> Links => _links;
+
         internal NavGraph Graph
         {
             get

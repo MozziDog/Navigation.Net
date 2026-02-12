@@ -6,7 +6,7 @@ namespace Navigation.Net.Pathfinding
 {
     public class NavGraph
     {
-        private List<INavNode> _nodes = new();
+        private List<INavNode> _nodes = new List<INavNode>();
     
         public List<INavNode> Nodes => _nodes;
         
@@ -15,7 +15,7 @@ namespace Navigation.Net.Pathfinding
             var navGraph = new NavGraph();
             
             // Add Nodes for merged polygons
-            List<ConvexNode> convexNodes = new();
+            var convexNodes = new List<ConvexNode>();
             foreach (var poly in polygons)
             {
                 var node = navGraph.AddConvexNode(poly);

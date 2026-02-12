@@ -34,9 +34,9 @@ namespace Navigation.Net.Pathfinding
             if (start == end)
                 return new List<INavNode>();
             
-            PriorityQueue<INavNode, double> pq = new();
-            HashSet<INavNode> visited = new();
-            Dictionary<INavNode, INavNode> parent = new();
+            var pq = new PriorityQueue<INavNode, double>();
+            var visited = new HashSet<INavNode>();
+            var parent = new Dictionary<INavNode, INavNode>();
         
             pq.Enqueue(start, 0);
 
@@ -127,7 +127,7 @@ namespace Navigation.Net.Pathfinding
                 // Add NavLink points directly to path
                 for (; i < nodes.Count; i++)
                 {
-                    if (nodes[i] is not LinkNode) break;
+                    if (!(nodes[i] is LinkNode)) break;
                     path.Add(nodes[i].Point);
                 }
                 
